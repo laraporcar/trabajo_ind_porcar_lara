@@ -1,0 +1,25 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - trabajo_ind_porcar_lara.qmd
+    - trabajo.qmd
+  resources:
+    - img/
+
+website:
+  title: "Wes Anderson"
+  navbar:
+    left:
+      - href: trabajo_ind_porcar_lara.qmd
+        text: Inicio
+      - href: trabajo.qmd
+        text: El trabajo
+
+lang: es
+
+format:
+  html:
+    theme:
+      - cosmo
+      - wes.scss

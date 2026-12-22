@@ -1,0 +1,30 @@
+/*-- scss:defaults --*/
+// Colores de The Grand Budapest Hotel (paquete wesanderson)
+$rosa:    #E6A0C4;
+$crema:   #FDF6E3;
+$granate: #5B1A18;
+$coral:   #FD6467;
+$melocoton: #F1BB7B;
+
+$body-bg:        $crema;            // mismo fondo que los gráficos
+$body-color:     #3B2A28;
+$link-color:     #B8343A;           // coral más oscuro para que se lea bien
+$headings-color: $granate;
+
+$navbar-bg: $rosa;
+$navbar-fg: $granate;
+$navbar-hl: #9E1F2A;           // rojo oscuro para la página activa
+
+$footer-bg: $crema;
+
+/*-- scss:rules --*/
+.navbar-title { font-weight: 700; }
+.navbar .nav-link.active { font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+
+h1.title { color: $granate; }
+
+// Caja del código y bloques de código con un tono crema algo más oscuro
+div.sourceCode, pre { background-color: #F6E9D3; }
+
+// Línea fina bajo los títulos de sección
+h2 { border-bottom: 2px solid $melocoton; padding-bottom: .2em; }

@@ -1,0 +1,31 @@
+---
+title: Todo lo que no sabías que querías saber sobre Wes Anderson  
+author: Lara Porcar
+image: img/wes_picture.webp
+about:
+  template: trestles              #- {jolla, trestles, solana, marquee,broadside}
+  image-shape: rectangle          #- {rectangle, rounded, round}
+  image-width: 16em
+  links:
+    - icon: envelope
+      text: e-mail
+      href: "mailto:laporhon2@alumni.uv.es"            
+    - icon: github
+      text: Github
+      href: "https://github.com/laraporcar"            
+    - icon: linkedin
+      text: LinkedIn
+      href: "https://www.linkedin.com/in/laraporca"   
+toc: false
+code-tools: false
+---
+
+Hola, soy Lara Porcar Honrubia
+
+Esta web sirve para presentar mi trabajo individual para la asignatura "Programación y manejo de datos en la era del Big Data", optativa de GECO en la Facultad de Economía de la Universitat de València.
+
+La web de la asignatura está [aquí](https://perezp44.github.io/intro-ds-26-27-web/) y los trabajos de nuestros compañeros de curso pueden verse [aquí](https://perezp44.github.io/intro-ds-26-27-web/05-trabajos-estudiantes.html).
+
+Mi trabajo lleva por título: "Todo lo que no sabías que querías saber sobre Wes Anderson". El objetivo es explorar el universo de este gran referente del cine indie, al que personalmente admiro mucho.
+
+El trabajo puede verse [aquí](trabajo.html).
