@@ -15,7 +15,7 @@ about:
       href: "https://github.com/laraporcar"            
     - icon: linkedin
       text: LinkedIn
-      href: "https://www.linkedin.com/in/laraporca"   
+      href: "https://www.linkedin.com/in/laraporcar"   
 toc: false
 code-tools: false
 ---
